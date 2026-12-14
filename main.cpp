@@ -15,6 +15,11 @@ double circleArea(double r) {
     return PI * r * r;
 }
 
+// Длина окружности радиуса r
+double circleCircumference(double r) {
+    return 2 * PI * r;
+}
+
 // === Главная функция: меню ===
 int main() {
     int choice;
@@ -23,6 +28,7 @@ int main() {
     do {
         cout << "\n=== Вариант 3: расчёты для круга ===\n";
         cout << "1. Площадь круга\n";
+        cout << "2. Длина окружности\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
@@ -35,6 +41,15 @@ int main() {
                     cout << "Ошибка: радиус не может быть отрицательным.\n";
                 } else {
                     cout << "Площадь круга: " << circleArea(r) << "\n";
+                }
+                break;
+            case 2:
+                cout << "Введите радиус r: ";
+                cin >> r;
+                if (r < 0) {
+                    cout << "Ошибка: радиус не может быть отрицательным.\n";
+                } else {
+                    cout << "Длина окружности: " << circleCircumference(r) << "\n";
                 }
                 break;
             case 0:
